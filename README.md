@@ -25,7 +25,13 @@ Edit and save a PO file in your `review` folder. On Windows, double-click `previ
 2. Enter the language code. **Include fuzzy translations** is selected by default.
 3. Select **Start preview**. Check the activity log for compilation results and errors.
 
+![Preview launcher showing the PO folder, language, and activity log](launcher.png)
+
 Writer opens first. To review a Calc translation, select **File → New → Spreadsheet**. After each edit, save the PO file, close all preview windows and select **Start preview** again.
+
+The comparison below shows the original LibreOffice interface on the left and the preview with the revised translations on the right.
+
+![Two LibreOffice windows side by side, with the original translations on the left and the revised translations on the right](lo-edit.png)
 
 The launcher saves your choices to the local `preview.ini` file when you select **Save settings** or **Start preview**.
 
